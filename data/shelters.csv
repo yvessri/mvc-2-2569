@@ -1,0 +1,11 @@
+shelterId,capacityMax,current,riskLevel
+S001,3,3,low
+S002,3,3,low
+S003,4,4,low
+S004,4,4,medium
+S005,4,4,medium
+S006,3,3,medium
+S007,3,3,high
+S008,2,2,high
+S009,2,2,high
+S010,2,1,high
